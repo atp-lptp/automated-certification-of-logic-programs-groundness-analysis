@@ -1,2 +1,2 @@
-member(X,[X|_]).
-member(X,[_|L]) :- member(X,L).
+member(X,[X|L]).
+member(X,[Y|L]) :- member(X,L).
